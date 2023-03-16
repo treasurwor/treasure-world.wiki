@@ -1,0 +1,35 @@
+The App respects and protects the personal privacy of all users of the service. In order to provide you with more accurate and personalized services, the App will use and disclose your personal information in accordance with the provisions of this Privacy Policy. However, the APP will treat such information with a high degree of diligence and prudence. Except as otherwise provided in this Privacy Policy, the App will not disclose such information to the public or provide it to third parties without your prior permission. The App will update this Privacy Policy from time to time. When you agree to the Application Service Usage Agreement, you are deemed to have agreed to all contents of this Privacy Policy. This Privacy policy is an integral part of the Application Service Usage Agreement.
+1. Scope of application
+(a) The personal registration information you provide as required by the App when you register an account with the App;
+(b) Information on your browser and computer automatically received and recorded by the App when you use the network services of the App or visit the web pages of the App platform, including but not limited to your IP address, the type of browser, the language used, the date and time of access, software and hardware characteristics information and web page records required by you;
+(c) Users' personal data obtained by the App from business partners through legal means.
+You understand and agree that the following information is not subject to this Privacy Policy:
+(a) Keyword information entered by you when using the search services provided by the Application Platform;
+(b) Information and data collected by the App and published by you in the App, including but not limited to participation in activities, transaction information and evaluation details;
+(c) Violations of laws or violations of the Rules of the Application and measures taken against you by the Application.
+2. Information use
+(a) The App will not provide, sell, rent, share or trade your personal information to any unrelated third party, unless prior permission is obtained from you, or such third party and the App (including affiliated companies of the App) provide services for you individually or jointly, and they will be prohibited from accessing all such information including those previously accessible to them after the service ends.
+(b) The App also does not allow any third party to collect, edit, sell or disseminate your personal information without compensation by any means. If any user of the App Platform engages in the above activities, upon discovery, the App shall have the right to immediately terminate the Service Agreement with such user.
+(c) For the purpose of serving users, the App may, through the use of your personal information, provide you with information of interest to you, including but not limited to sending you information about products and services, or share information with the App's partners so that they can send you information about their products and services (the latter requires your prior consent).
+3. Information disclosure
+Under the following circumstances, the App will disclose your personal information in whole or in part according to your personal will or the provisions of the law:
+(a) Disclose to third parties with your prior consent;
+(b) Share your personal information with third parties in order to provide the products and services you require;
+(c) Disclose to a third party or an administrative or judicial body in accordance with the relevant provisions of law or at the request of an administrative or judicial body;
+(d) If you violate relevant Chinese laws and regulations or the Application Service Agreement or relevant rules, you need to disclose to a third party;
+(e) If you are a qualified IPR complainant and have filed a complaint, disclose it to the respondent at the request of the Respondent so that both parties can settle possible rights disputes;
+(f) In a transaction created on the App Platform, if any party to the transaction performs or partially performs its transaction obligations and requests for information disclosure, the App has the right to decide to provide the user with the contact information and other necessary information of its counterparty to facilitate the completion of the transaction or the settlement of the dispute.
+(g) other disclosures deemed appropriate by the App in accordance with laws, regulations or policies of the Website.
+4. Information storage and exchange
+The information and data about you collected by the App will be stored in the servers of the App and/or its affiliates, and such information and data may be sent to the country or region where you are located or outside the territory where the information and data collected by the App are located and can be accessed, stored and displayed outside the territory.
+5. Use of cookies
+(a) If you do not refuse to accept cookies, the App will set or access cookies on your computer so that you can log in to or use the services or functions of the App Platform that rely on cookies. cookies can be used by the App to provide you with more thoughtful personalized services, including promotional services.
+(b) You have the option to accept or reject cookies. You can refuse to accept cookies by modifying your browser Settings. However, if you choose not to accept cookies, you may not be able to log in to or use the application's network services or functions that rely on cookies.
+(c) This Policy applies to information obtained through cookies set by the App.
+6. Information security
+(a) This application account has security protection function, please keep your user name and password properly. The application will encrypt the user password and other security measures to ensure that your information is not lost, abused and altered. Despite the aforementioned security measures, please note that there is no such thing as "perfect security measures" on information networks.
+(b) When using the Application network Services to conduct online transactions, you will inevitably have to contact the counterparty or potential transaction pair
+7. Changes to this Privacy Policy
+(a) If we decide to change our Privacy Policy, we will publish these changes in this Policy, on our website, and wherever we deem appropriate so that you understand how we collect and use your personal information, who has access to it, and under what circumstances we will disclose it.
+(b) The Company reserves the right to modify this policy at any time, so please check back often. If there is a material change to this policy, the Company will inform through the website notice form.
+Party B discloses its personal information, such as contact information or postal address. Please protect your personal information properly and only provide it to others when necessary. If you find that your personal information is leaked, especially the user name and password of the App, please contact the customer service of the App immediately so that the App can take appropriate measures.
